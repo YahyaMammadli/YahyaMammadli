@@ -29,13 +29,14 @@
   <a href="https://dotnet.microsoft.com/apps/aspnet"><img src="https://skillicons.dev/icons?i=dotnet" width="55" alt="ASP.NET Core"></a>
   <a href="https://learn.microsoft.com/ef/core/"><img src="https://skillicons.dev/icons?i=dotnet" width="55" alt="Entity Framework Core"></a>
   <a href="https://jwt.io/"><img src="./icons/jwt.svg" width="55" alt="JWT"></a>
+  <a href="https://oauth.net/2/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oauth/oauth-original.svg" width="55" alt="OAuth 2.0"></a>
   <a href="https://www.microsoft.com/sql-server"><img src="./icons/mssql.svg" width="55" alt="Microsoft SQL Server"></a>
   <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="55" alt="PostgreSQL"></a>
   <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="55" alt="MongoDB"></a>
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"></a>
 </p>
 
-**ASP.NET Core Web API · ASP.NET Core MVC · Entity Framework Core · JWT Authentication · Microsoft SQL Server · PostgreSQL · MongoDB · Python**
+**ASP.NET Core Web API · ASP.NET Core MVC · Entity Framework Core · JWT Authentication · OAuth 2.0 · Microsoft SQL Server · PostgreSQL · MongoDB · Python**
 
 ---
 
