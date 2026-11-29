@@ -31,10 +31,11 @@
   <a href="https://jwt.io/"><img src="./icons/jwt.svg" width="55" alt="JWT"></a>
   <a href="https://www.microsoft.com/sql-server"><img src="./icons/mssql.svg" width="55" alt="Microsoft SQL Server"></a>
   <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="55" alt="PostgreSQL"></a>
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="55" alt="MongoDB"></a>
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="55" alt="Python"></a>
 </p>
 
-**ASP.NET Core Web API · ASP.NET Core MVC · Entity Framework Core · JWT Authentication · Microsoft SQL Server · PostgreSQL · Python**
+**ASP.NET Core Web API · ASP.NET Core MVC · Entity Framework Core · JWT Authentication · Microsoft SQL Server · PostgreSQL · MongoDB · Python**
 
 ---
 
